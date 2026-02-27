@@ -1,0 +1,1265 @@
+Satellite Command & Communications Security
+Sovereign-Grade Protection for Satellite Missions
+SecureSat Guardian protects TT&C channels, SATCOM links, payload data, and ground station operations against state-level threats and quantum-era risks. Defence-aligned. Mission-critical. Sovereign by design.
+
+Request Technical Briefing
+Download Capability Statement
+NATO / EU SECRET Clearance
+ISO 9001 & 27001 (TÜV SÜD)
+ESA Registered Entity
+EU-funded Space Research
+Foundational
+Why TT&C Security Matters
+Telemetry, Tracking, and Command (TT&C) is the lifeline of every satellite mission. It governs how ground operators monitor spacecraft health, track orbital position, and issue commands. A compromised TT&C channel means loss of sovereign control over national space assets.
+
+Telemetry
+Downlink data streams reporting satellite health, subsystem status, and sensor readings. Integrity protection prevents falsified status reports.
+
+Tracking
+Ranging and positioning signals that determine orbital parameters. Anti-spoofing measures prevent adversarial position manipulation.
+
+Command
+Authenticated uplink instructions controlling satellite behaviour. Command authentication prevents unauthorised manoeuvres and decommissioning.
+
+Capabilities
+Defence-Grade Satellite Security
+A comprehensive platform addressing the full spectrum of satellite cybersecurity requirements — from ground-to-orbit encryption to post-quantum readiness.
+
+TT&C Security
+End-to-end encryption and authentication for telemetry, tracking, and command channels. Protection against interception and unauthorised command injection.
+
+Anti-Spoofing & Replay Protection
+Real-time detection and mitigation of spoofed signals and replayed command sequences targeting satellite uplink channels.
+
+Sovereign Key Management
+HSM-integrated key lifecycle management with sovereign custody. Key injection, rotation, and revocation under national authority control.
+
+Post-Quantum Cryptography
+Hybrid classical-quantum cryptographic modes with crypto agility. Future-proof protection for long-duration missions.
+
+Secure Boot & Firmware Integrity
+Cryptographically verified boot chain and firmware update integrity. Prevention of supply-chain compromise at the hardware level.
+
+Ground Station Zero-Trust
+Zero-trust architecture integration for ground segment operations. Mutual authentication between ground stations and orbital assets.
+
+Constellation Readiness
+Scalable architecture supporting LEO, MEO, and GEO constellations. Inter-satellite link security for mesh network topologies.
+
+Anomaly Detection
+Continuous telemetry monitoring with behavioural analysis. Early detection of anomalous command patterns and signal interference.
+
+Integration API Layer
+Standards-based API interfaces for mission control systems and SOC tooling. Seamless integration with existing defence infrastructure.
+
+Deployment Flexibility
+Sovereign on-premises deployment, classified enclave operation, or hybrid models. Adapted to national security requirements.
+
+Operational Scenarios
+Operational Use Cases
+SecureSat Guardian addresses 12 defined operational scenarios spanning space segment protection, ground station security, mission lifecycle integrity, and regulatory compliance. Each use case maps threat conditions to specific platform mechanisms and modules.
+
+UC-01
+TT&C Command Spoofing Prevention
+Adversary injects fabricated commands into TT&C uplink to seize satellite control.
+
+Cryptographic command signing, replay protection, and authorisation workflows block all unauthorised commands.
+
+View use case
+UC-02
+Ground Station Compromise Mitigation
+State-level adversary gains persistent access to ground station network infrastructure.
+
+Zero-trust segmentation, least privilege, and independent crypto verification contain the breach.
+
+View use case
+UC-03
+Quantum Decryption Future-Proofing
+Adversaries harvest encrypted satellite data for future quantum decryption.
+
+Hybrid PQC/classical modes with crypto agility ensure quantum-resistant protection throughout mission lifetime.
+
+View use case
+UC-04
+Secure Firmware & OTA Update Protection
+In-orbit firmware update must be protected against tampering and supply chain compromise.
+
+Secure boot, signed updates, rollback protection, and supply chain attestation ensure firmware integrity.
+
+View use case
+UC-05
+Constellation-Wide Attack Containment
+Compromised constellation node attempts lateral movement across the fleet.
+
+Per-satellite key isolation and containment boundaries prevent compromise propagation.
+
+View use case
+UC-06
+Inter-Satellite Link Encryption
+Inter-satellite crosslinks carry mission data without encryption or authentication.
+
+Lightweight crosslink encryption and space-optimised key exchange protect all inter-satellite communications.
+
+View use case
+UC-07
+Emergency Sovereign Lockdown Mode
+Confirmed compromise requires immediate sovereign lockdown of satellite assets.
+
+Emergency command freeze, key revocation, and staged recovery path restore sovereign control.
+
+View use case
+UC-08
+Telemetry Anomaly Detection
+Subtle telemetry manipulation or command pattern deviation indicates ongoing compromise.
+
+Behavioural baselining, deviation detection, and SOC-integrated alerting identify threats early.
+
+View use case
+UC-09
+Mission Continuity During Cyber Incident
+Active cyber incident threatens mission operations across ground and space segments.
+
+Graceful degradation, fail-safe modes, and structured recovery maintain mission continuity.
+
+View use case
+UC-10
+Classified Mission Segmentation
+Multi-classification payloads require strict compartmentalisation on shared platforms.
+
+Independent crypto domains, compartment boundaries, and multi-level assurance enforce separation.
+
+View use case
+UC-11
+Regulatory & NIS2 Compliance Support
+NIS2 and national regulation require demonstrable satellite security governance.
+
+Structured risk management, audit evidence, and governance documentation support regulatory compliance.
+
+View use case
+UC-12
+Pre-Launch Secure Key Injection
+Pre-launch key provisioning must resist manufacturing chain and integration exposure.
+
+Secure injection workflows, multi-party oversight, and verification ensure key integrity before launch.
+
+View use case
+Request Technical Briefing
+Download Use Cases Overview
+New Publication
+Read the Technical Whitepaper
+50-page technical reference: threat models, cryptographic architecture, protocol specifications, formal security proofs, and NIS2 compliance mapping.
+
+View Whitepaper
+Assurance
+Engineered for Classified Missions
+SecureSat Guardian is designed to meet the security assurance expectations of defence and intelligence-grade satellite programmes.
+
+Systematic threat modelling aligned with space-specific attack taxonomies
+
+Continuous security testing with red-team readiness methodology
+
+Cryptographic agility enabling algorithm replacement without mission interruption
+
+Compliance alignment with ISO 27001, Common Criteria frameworks, and NATO standards
+
+Hardware security module integration for sovereign key custody
+
+Radiation-tolerant deployment considerations for space-grade hardware
+
+Bandwidth and latency optimisation for constrained orbital links
+
+Secure boot chain verification preventing firmware supply-chain attacks
+
+Ready to Secure Your Mission?
+Request a confidential technical briefing tailored to your satellite programme requirements.
+
+Request Technical Briefing
+Download Capability Statement
+SecureSat
+Guardian
+Sovereign-grade satellite command and communications security. Developed by Decent Cybersecurity.
+
+business@decentcybersecurity.eu
+decentcybersecurity.eu
+Platform
+Technology
+Architecture
+Threat Landscape
+Sovereign Deployment
+
+System Architecture
+Modular Security Architecture
+SecureSat Guardian comprises purpose-built security modules designed for independent operation and seamless composition. Each module addresses a specific satellite security domain while maintaining interoperability across the platform.
+
+SYSTEM OVERVIEW
+Layered Security Stack
+Space Segment
+TT&C Encryption Engine
+Command Authentication Module
+Key Management Subsystem
+Link Segment
+Crypto Agility Framework
+Secure Boot & Firmware Guard
+Ground Station Security Gateway
+Ground Segment
+Telemetry Anomaly Engine
+Constellation Manager
+Integration API Gateway
+Cross-Cutting
+Deployment Orchestrator
+Modules
+Security Module Inventory
+TT&C Encryption Engine
+Provides authenticated encryption for all telemetry, tracking, and command channels. Supports AES-256-GCM with PQC hybrid keying.
+
+Command Authentication Module
+Multi-factor command verification with sequence numbering, timestamp validation, and cryptographic authentication codes.
+
+Key Management Subsystem
+HSM-backed key generation, injection, storage, rotation, and revocation. Supports FIPS 140-3 Level 3 and Common Criteria evaluated modules.
+
+Crypto Agility Framework
+Algorithm abstraction layer enabling hot-swappable cryptographic primitives. Supports hybrid classical/PQC modes and graceful transitions.
+
+Secure Boot & Firmware Guard
+Cryptographic verification of boot chain integrity. Signed firmware updates with rollback protection and tamper detection.
+
+Ground Station Security Gateway
+Zero-trust access control for ground segment interfaces. Mutual TLS authentication, network segmentation, and audit logging.
+
+Telemetry Anomaly Engine
+Behavioural baseline monitoring with real-time anomaly detection. Alerts on command pattern deviations, signal interference, and timing anomalies.
+
+Constellation Manager
+Secure inter-satellite link management for LEO/MEO/GEO constellations. Mesh key distribution and authenticated routing.
+
+Integration API Gateway
+RESTful and gRPC interfaces for mission control, SOC, and C2 system integration. STIX/TAXII compatible threat intelligence feeds.
+
+Deployment Orchestrator
+Configuration management for on-premises, classified enclave, and hybrid deployments. Infrastructure-as-code templates for reproducible installations.
+
+Data Flows
+Secure Communication Flows
+Every data path — uplink command, downlink telemetry, and inter-satellite link — is individually authenticated and encrypted with mission-specific keying material.
+
+Uplink (Command)
+01
+Ground operator authenticates via MFA
+02
+Command encrypted with session key
+03
+Sequence numbered + timestamped
+04
+Satellite verifies auth code before execution
+Downlink (Telemetry)
+01
+Telemetry encrypted at source
+02
+Integrity-protected with MAC
+03
+Ground station decrypts and verifies
+04
+Anomaly engine analyses patterns
+Inter-Satellite
+01
+Mutual authentication between nodes
+02
+Ephemeral session keys per link
+03
+Mesh routing with authenticated paths
+04
+Key refresh on configurable intervals
+Related Use Cases
+UC-01
+TT&C Command Spoofing Prevention
+
+UC-05
+Constellation-Wide Attack Containment
+
+UC-04
+Secure Firmware & OTA Update Protection
+
+UC-08
+Telemetry Anomaly Detection
+
+UC-10
+Classified Mission Segmentation
+
+Ready to Secure Your Mission?
+Request a confidential technical briefing tailored to your satellite programme requirements.
+
+Request Technical Briefing
+Download Capability Statement
+
+
+Operational Scenarios
+Operational Use Cases
+Satellite command and communications security scenarios mapped to mission risk. Each use case defines a threat scenario, its operational impact, and SecureSat Guardian's technical response.
+
+Request Technical Briefing
+Download Use Cases Overview
+NATO / EU SECRET Clearance
+ISO 9001 & 27001 (TÜV SÜD)
+ESA Registered Entity
+EU-funded Space Research
+How to Read These Use Cases
+Each use case describes a specific threat scenario relevant to satellite missions.
+Operational Impact outlines the consequences if the scenario is not addressed.
+SecureSat Guardian Response describes the platform's defensive approach.
+Key Mechanisms lists specific technical controls and protocols involved.
+Modules Involved maps the use case to SecureSat Guardian platform components.
+Evidence & Assurance Approach describes how the response is validated without making unverifiable claims.
+Domain
+All Domains
+Space Segment(5)
+Ground Segment(1)
+Lifecycle(4)
+Compliance(2)
+Priority
+All Priorities
+Mission Critical(6)
+High(5)
+Foundational(1)
+UC-01
+TT&C Command Spoofing Prevention
+Space Segment
+Mission Critical
+Scenario
+An adversary with RF transmission capability targets the satellite uplink frequency to inject fabricated commands. These commands could trigger unintended orbital manoeuvres, payload deactivation, or forced decommissioning. The attack exploits weak or absent command authentication on the TT&C uplink channel.
+
+Operational Impact
+Loss of sovereign control over satellite manoeuvres and payload operations
+Potential collision risk from unauthorised orbital changes
+Mission termination through forced decommissioning commands
+Degraded confidence in command channel integrity across the constellation
+SecureSat Guardian Response
+Cryptographic command signing with per-satellite key material ensures only authorised ground stations can issue valid commands
+Multi-step authorisation workflow for critical commands (manoeuvre, decommission) requiring dual-operator approval
+Replay protection via monotonic sequence counters and timestamp-bounded acceptance windows
+Command whitelisting restricts executable command sets per mission phase
+Key Mechanisms
+01
+HMAC-based or digital signature-based command authentication codes
+02
+Monotonic sequence numbering with configurable rollover policy
+03
+Timestamp validation with clock drift tolerance parameters
+04
+Command whitelist enforcement per mission phase configuration
+05
+Multi-party authorisation protocol for critical command categories
+06
+Real-time command rejection logging and alerting
+07
+Per-satellite unique keying material preventing cross-asset spoofing
+Modules Involved
+Post-Quantum Cryptographic Core
+Sovereign Key Management
+Threat Intelligence & Monitoring
+Deployment Fit
+Sovereign on-premises or classified enclave deployment. Command signing keys managed within national HSM infrastructure.
+
+Evidence & Assurance Approach
+Threat modelling covers known TT&C uplink attack vectors including signal replay and command injection
+Penetration testing includes RF-layer command spoofing simulation
+Full audit trail of command authentication successes and failures
+Red-team exercises validate authorisation workflow resistance
+Related Reading
+Post-Quantum Cryptographic Architecture
+System Architecture & Modules
+Ground Station Compromise Mitigation
+Telemetry Anomaly Detection
+Discuss This Scenario
+UC-02
+Ground Station Compromise Mitigation
+Ground Segment
+Mission Critical
+Scenario
+A state-level adversary gains persistent access to a ground station network through supply chain compromise, insider threat, or network exploitation. The attacker attempts to leverage ground station credentials and network position to issue commands to orbital assets or exfiltrate telemetry data.
+
+Operational Impact
+Compromised ground station becomes a vector for satellite command injection
+Telemetry data exfiltration exposing mission intelligence
+Lateral movement risk across multi-site ground networks
+Loss of trust in ground-to-orbit communication integrity
+SecureSat Guardian Response
+Zero-trust ground station architecture with network segmentation isolating command, telemetry, and administrative functions
+Least privilege access controls with role-based command authorisation per operator and per mission
+Independent cryptographic verification at the satellite — commands validated regardless of ground station trust status
+Blast-radius reduction through per-station key isolation preventing cross-site credential reuse
+Key Mechanisms
+01
+Network micro-segmentation between command, telemetry, and management planes
+02
+Mutual TLS authentication between all ground segment components
+03
+Independent on-board command verification not reliant on ground station identity alone
+04
+Per-station cryptographic key material with independent revocation capability
+05
+Continuous monitoring with behavioural baselining of ground station activity
+06
+Privilege escalation detection and automated session termination
+Modules Involved
+Ground Station Zero-Trust
+Sovereign Key Management
+Threat Intelligence & Monitoring
+Integration API Layer
+Deployment Fit
+Sovereign on-premises deployment across all ground station sites. Classified enclave for key management infrastructure.
+
+Evidence & Assurance Approach
+Threat modelling includes insider threat and supply chain compromise scenarios for ground segment
+Network penetration testing validates segmentation and lateral movement prevention
+Audit logging of all ground station access and command issuance events
+Incident response procedures tested through tabletop exercises
+Related Reading
+Satellite Threat Landscape
+Sovereign Trust Model
+TT&C Command Spoofing Prevention
+Mission Continuity During Cyber Incident
+Discuss This Scenario
+UC-03
+Quantum Decryption Future-Proofing
+Lifecycle
+High
+Scenario
+Intelligence agencies are known to collect encrypted satellite communications for future decryption when quantum computers become operationally capable — the 'harvest now, decrypt later' strategy. Satellite missions launching today with 15–25 year lifetimes will operate entirely within the quantum threat window.
+
+Operational Impact
+Historical and future telemetry data exposed to retrospective decryption
+Command channel encryption rendered ineffective against quantum-capable adversaries
+Long-term mission confidentiality permanently compromised
+National security implications for classified mission data
+SecureSat Guardian Response
+Hybrid cryptographic mode combining classical algorithms with post-quantum candidates for immediate protection
+Crypto agility framework enabling algorithm replacement without firmware updates or mission interruption
+Forward-compatible key management supporting PQC key sizes and exchange protocols
+Proactive transition planning aligned with national and NATO quantum-readiness timelines
+Key Mechanisms
+01
+Hybrid KEM combining ML-KEM (CRYSTALS-Kyber) with ECDH for key establishment
+02
+Hybrid signatures combining ML-DSA (CRYSTALS-Dilithium) with ECDSA
+03
+Algorithm abstraction layer enabling hot-swap of cryptographic primitives
+04
+Configuration-driven algorithm selection without code changes
+05
+Key management subsystem supporting enlarged PQC key and ciphertext sizes
+06
+Bandwidth-aware PQC parameter selection for constrained TT&C channels
+07
+Transition scheduling tools for phased migration across constellation assets
+Modules Involved
+Post-Quantum Cryptographic Core
+Sovereign Key Management
+Orbital Security Module
+Deployment Fit
+All deployment models. Hybrid mode operates transparently across sovereign on-premises, classified enclave, and hybrid configurations.
+
+Evidence & Assurance Approach
+Cryptographic architecture reviewed against CNSA 2.0 transition guidance
+Performance benchmarking of PQC algorithms on representative space-grade processors
+Interoperability testing between hybrid and classical-only endpoints
+Algorithm agility validated through simulated algorithm deprecation exercises
+Related Reading
+Post-Quantum Cryptographic Architecture
+System Architecture & Modules
+Inter-Satellite Link Encryption
+Pre-Launch Secure Key Injection
+Discuss This Scenario
+UC-04
+Secure Firmware & OTA Update Protection
+Lifecycle
+Mission Critical
+Scenario
+A satellite requires an in-orbit firmware update to address a vulnerability or add capability. The update channel must be protected against supply chain tampering, man-in-the-middle modification, and injection of malicious firmware that could permanently compromise the spacecraft.
+
+Operational Impact
+Malicious firmware gains persistent control of satellite bus or payload processors
+Supply chain compromise introduces dormant implants activated post-update
+Failed or corrupted update renders satellite subsystems inoperable
+Inability to patch vulnerabilities leaves known weaknesses exposed indefinitely
+SecureSat Guardian Response
+Secure boot chain ensures only cryptographically signed firmware executes on satellite processors
+Signed firmware update packages with multi-party release authorisation and integrity verification
+Rollback protection prevents reversion to known-vulnerable firmware versions
+Supply chain integrity verification through firmware attestation and bill-of-materials validation
+Key Mechanisms
+01
+Hardware-rooted secure boot with chain-of-trust from bootloader to application
+02
+Code signing with asymmetric keys (PQC-ready) held in sovereign HSM infrastructure
+03
+Anti-rollback counters preventing installation of outdated firmware images
+04
+Firmware manifest validation including version, hash, and signing authority checks
+05
+Staged update deployment with verification checkpoints before commitment
+06
+Recovery mode with fallback firmware partition for failed update scenarios
+07
+Build reproducibility and binary attestation for supply chain integrity
+Modules Involved
+Integrity & Update Chain
+Sovereign Key Management
+Post-Quantum Cryptographic Core
+Deployment Fit
+Sovereign on-premises for signing infrastructure. Update distribution via classified or hybrid channels depending on mission classification.
+
+Evidence & Assurance Approach
+Secure boot chain tested against fault injection and glitching attacks
+Firmware signing process audited as part of ISO 27001 information security management
+Rollback protection validated through deliberate downgrade attempt testing
+Supply chain integrity procedures documented and subject to periodic review
+Related Reading
+System Architecture & Modules
+Satellite Threat Landscape
+Pre-Launch Secure Key Injection
+Mission Continuity During Cyber Incident
+Discuss This Scenario
+UC-05
+Constellation-Wide Attack Containment
+Space Segment
+Mission Critical
+Scenario
+An attacker compromises one satellite in a constellation and attempts to use inter-satellite links or shared credentials to propagate access across the fleet. Without containment boundaries, a single-asset compromise could escalate to constellation-wide loss of control.
+
+Operational Impact
+Single compromise escalates to multi-satellite loss of control
+Shared credentials enable lateral movement across constellation assets
+Constellation-wide service degradation or denial
+Recovery complexity multiplied across affected assets
+SecureSat Guardian Response
+Key isolation per satellite ensures compromise of one asset's keying material does not expose others
+Cryptographic containment boundaries prevent credential reuse across constellation segments
+Constellation-scale response automation enables rapid isolation of compromised nodes
+Independent per-satellite security state assessment prevents cascading trust assumptions
+Key Mechanisms
+01
+Per-satellite unique key sets with independent lifecycle management
+02
+Cryptographic domain separation between constellation segments
+03
+Automated compromised-node isolation via authenticated revocation commands
+04
+Inter-satellite link authentication preventing unauthenticated mesh participation
+05
+Constellation health monitoring with per-node anomaly scoring
+06
+Graduated response protocols: isolate, contain, recover, re-key
+07
+Post-incident re-keying procedures for affected constellation segments
+Modules Involved
+Orbital Security Module
+Sovereign Key Management
+Threat Intelligence & Monitoring
+Integration API Layer
+Deployment Fit
+Sovereign on-premises for constellation management. Distributed ground station deployment for multi-site command authority.
+
+Evidence & Assurance Approach
+Constellation-scale threat modelling covering lateral movement scenarios
+Containment boundary testing through simulated single-node compromise exercises
+Key isolation validation confirming cryptographic independence between assets
+Recovery procedures tested through constellation re-keying exercises
+Related Reading
+System Architecture & Modules
+Inter-Satellite Link Encryption
+Emergency Sovereign Lockdown Mode
+Mission Continuity During Cyber Incident
+Discuss This Scenario
+UC-06
+Inter-Satellite Link Encryption
+Space Segment
+High
+Scenario
+Satellites in a constellation communicate via optical or RF inter-satellite links (ISLs) for data relay and mesh networking. These crosslinks carry mission data, telemetry, and potentially command forwarding. Without encryption and authentication, ISLs are vulnerable to interception and manipulation.
+
+Operational Impact
+Mission data exposed to interception on unencrypted crosslinks
+Man-in-the-middle manipulation of inter-satellite command forwarding
+Mesh routing exploitation enabling traffic redirection through compromised nodes
+Constellation integrity degradation through unauthenticated link participation
+SecureSat Guardian Response
+Crosslink encryption using lightweight authenticated encryption suited for space-constrained processors
+Key exchange protocols optimised for ISL latency and bandwidth characteristics
+Mutual authentication between constellation nodes before link establishment
+Per-link ephemeral session keys providing forward secrecy
+Key Mechanisms
+01
+AES-256-GCM authenticated encryption for crosslink data protection
+02
+Lightweight key exchange protocol optimised for space segment constraints
+03
+Pre-positioned keying material supplemented by in-orbit key agreement
+04
+Per-link session keys with configurable refresh intervals
+05
+Link authentication preventing rogue node mesh participation
+06
+Bandwidth-efficient cryptographic overhead for constrained ISL channels
+07
+PQC-ready key exchange for long-duration constellation operations
+Modules Involved
+Orbital Security Module
+Post-Quantum Cryptographic Core
+Sovereign Key Management
+Deployment Fit
+Space segment security module deployed on-board constellation assets. Key management infrastructure in sovereign on-premises ground facilities.
+
+Evidence & Assurance Approach
+ISL encryption performance benchmarked on representative space-grade processors
+Key exchange protocol validated for space-specific latency and link availability patterns
+Interoperability testing across heterogeneous constellation node types
+Forward secrecy verification through key compromise simulation
+Related Reading
+Post-Quantum Cryptographic Architecture
+Constellation-Wide Attack Containment
+TT&C Command Spoofing Prevention
+Discuss This Scenario
+UC-07
+Emergency Sovereign Lockdown Mode
+Space Segment
+Mission Critical
+Scenario
+A confirmed or suspected compromise triggers the need for immediate sovereign lockdown of satellite assets. The operator must freeze all command acceptance, revoke potentially compromised keys, and transition to a recovery posture — all while maintaining basic spacecraft safety functions.
+
+Operational Impact
+Continued acceptance of potentially compromised commands risks further damage
+Delay in lockdown extends adversary dwell time and operational impact
+Recovery without pre-planned procedures risks spacecraft loss
+Multi-stakeholder coordination complexity during crisis response
+SecureSat Guardian Response
+Sovereign control enables immediate command freeze via authenticated emergency protocol
+Key revocation propagated to affected assets via priority authenticated channel
+Pre-defined recovery path with staged re-authentication and re-keying procedures
+Spacecraft safety functions maintained independently of command channel lockdown
+Key Mechanisms
+01
+Emergency lockdown command with highest-priority authentication and dual-operator authorisation
+02
+Immediate key revocation for compromised key sets
+03
+Command acceptance freeze with configurable scope (full, partial, mission-specific)
+04
+Independent safe-mode operation maintaining orbital station-keeping and telemetry
+05
+Staged recovery protocol: verify → re-authenticate → re-key → resume
+06
+Out-of-band recovery channel for scenarios where primary command path is compromised
+07
+Post-incident forensic data preservation during lockdown
+Modules Involved
+Sovereign Key Management
+Orbital Security Module
+Threat Intelligence & Monitoring
+Ground Station Zero-Trust
+Deployment Fit
+Sovereign on-premises with dedicated emergency operations centre integration. Classified enclave for key revocation infrastructure.
+
+Evidence & Assurance Approach
+Emergency lockdown procedures tested through regular tabletop and live exercises
+Recovery path validated including full re-keying scenario timing
+Command freeze response latency measured and documented
+Forensic data preservation capability verified during exercises
+Related Reading
+Sovereign Trust Model
+Mission Continuity During Cyber Incident
+Constellation-Wide Attack Containment
+TT&C Command Spoofing Prevention
+Discuss This Scenario
+UC-08
+Telemetry Anomaly Detection
+Space Segment
+High
+Scenario
+Subtle manipulation of telemetry data or gradual deviation in command patterns may indicate an ongoing compromise that evades binary detection rules. The operator requires continuous behavioural monitoring to identify anomalies before they escalate to mission-threatening events.
+
+Operational Impact
+Undetected telemetry manipulation masks adversary activity
+Gradual command pattern changes go unnoticed until critical threshold breach
+Delayed detection extends adversary dwell time and increases recovery cost
+False situational awareness based on manipulated status reports
+SecureSat Guardian Response
+Telemetry anomaly baselining establishes normal behavioural patterns per satellite and subsystem
+Command pattern deviation detection identifies shifts in command frequency, type, or timing
+Alerting integration with SOC and mission control systems for coordinated response
+Contextual anomaly scoring reduces false positives through multi-parameter correlation
+Key Mechanisms
+01
+Statistical baseline modelling of telemetry parameters per subsystem
+02
+Command pattern analysis detecting frequency, sequence, and timing deviations
+03
+Multi-parameter anomaly correlation reducing false positive rates
+04
+Configurable alert thresholds per mission risk profile
+05
+STIX/TAXII compatible threat intelligence feed integration
+06
+SOC integration via syslog, SIEM connectors, and REST API
+07
+Historical anomaly data retention for trend analysis and forensics
+08
+Machine-learning-ready data export for advanced detection pipeline integration
+Modules Involved
+Threat Intelligence & Monitoring
+Integration API Layer
+Orbital Security Module
+Deployment Fit
+Hybrid deployment: monitoring components in approved environments, alerting and correlation in sovereign SOC infrastructure.
+
+Evidence & Assurance Approach
+Detection capability validated against simulated anomaly injection scenarios
+False positive rates measured and documented per anomaly category
+Alert response procedures tested through integrated SOC exercises
+Historical detection performance metrics maintained for continuous improvement
+Related Reading
+Satellite Threat Landscape
+System Architecture & Modules
+Mission Continuity During Cyber Incident
+TT&C Command Spoofing Prevention
+Discuss This Scenario
+UC-09
+Mission Continuity During Cyber Incident
+Lifecycle
+Mission Critical
+Scenario
+An active cyber incident affects ground infrastructure, communication channels, or satellite subsystems. The mission must continue operating in a degraded but controlled mode while incident response proceeds. Unplanned system shutdown or panic responses risk greater damage than the incident itself.
+
+Operational Impact
+Uncontrolled shutdown during incident causes secondary damage or orbital risk
+Loss of situational awareness during response delays recovery
+Operator confusion without pre-defined degradation procedures
+Extended mission downtime from unstructured recovery attempts
+SecureSat Guardian Response
+Graceful degradation modes maintain essential satellite functions while isolating compromised components
+Fail-safe configurations ensure spacecraft safety during command channel disruption
+Pre-defined mission continuity procedures with clear escalation and decision criteria
+Structured recovery sequencing from degraded to nominal operations
+Key Mechanisms
+01
+Graduated degradation levels: nominal → elevated → restricted → safe-mode
+02
+Automatic fail-safe activation when command channel integrity cannot be verified
+03
+Essential function preservation: station-keeping, telemetry, and safety subsystems
+04
+Incident classification framework driving automated response selection
+05
+Communication redundancy across primary and backup command channels
+06
+Operator decision support with pre-computed response option matrices
+07
+Post-incident transition procedures from degraded to nominal operations
+08
+Lessons-learned capture framework for continuous procedure refinement
+Modules Involved
+Orbital Security Module
+Threat Intelligence & Monitoring
+Ground Station Zero-Trust
+Integration API Layer
+Deployment Fit
+All deployment models. Mission continuity procedures integrated into sovereign operational doctrine.
+
+Evidence & Assurance Approach
+Mission continuity procedures validated through regular tabletop and simulation exercises
+Degradation mode transitions tested in representative operational environments
+Recovery timing documented and benchmarked against mission requirements
+Coordination procedures validated with multi-stakeholder participation
+Related Reading
+Sovereign Trust Model
+Emergency Sovereign Lockdown Mode
+Telemetry Anomaly Detection
+Ground Station Compromise Mitigation
+Discuss This Scenario
+UC-10
+Classified Mission Segmentation
+Compliance
+High
+Scenario
+A satellite platform carries multiple payloads or missions operating at different classification levels. Security architecture must enforce strict compartmentalisation ensuring that compromise or access at one classification level cannot expose data or control paths at a higher level.
+
+Operational Impact
+Cross-classification data leakage exposes higher-classification mission intelligence
+Shared cryptographic domains create single points of failure across classification boundaries
+Regulatory non-compliance resulting from inadequate compartmentalisation
+Multi-tenant mission architectures require verifiable separation guarantees
+SecureSat Guardian Response
+Compartmentalisation enforced through independent cryptographic domains per classification level
+Separation of crypto domains with independent key material, algorithms, and management infrastructure
+Multi-level security assurance through layered verification and cross-domain guards
+Independent audit trails per classification compartment
+Key Mechanisms
+01
+Independent cryptographic key hierarchies per classification domain
+02
+Hardware-enforced memory and processing isolation where supported
+03
+Cross-domain guard integration for controlled information release
+04
+Per-compartment audit logging with classification-appropriate retention
+05
+Independent key management ceremonies per classification level
+06
+Verification testing of compartment boundary integrity
+07
+Configuration management ensuring classification-appropriate algorithm selection
+Modules Involved
+Sovereign Key Management
+Post-Quantum Cryptographic Core
+Orbital Security Module
+Integration API Layer
+Deployment Fit
+Classified enclave deployment with physical and logical separation aligned to national classification handling requirements.
+
+Evidence & Assurance Approach
+Compartment boundary testing through controlled cross-domain access attempts
+Independent audit of classification domain separation mechanisms
+Compliance mapping to national and allied classification handling frameworks
+Regular verification of compartment integrity during operational lifecycle
+Related Reading
+Sovereign Trust Model
+System Architecture & Modules
+Regulatory & NIS2 Compliance Support
+Pre-Launch Secure Key Injection
+Discuss This Scenario
+UC-11
+Regulatory & NIS2 Compliance Support
+Compliance
+Foundational
+Scenario
+Space infrastructure operators are increasingly subject to the EU NIS2 Directive and national implementing legislation classifying satellite services as essential or important entities. Operators must demonstrate risk management measures, incident reporting capability, and governance documentation to regulatory authorities.
+
+Operational Impact
+Non-compliance with NIS2 exposes operators to enforcement actions and penalties
+Absent governance documentation fails regulatory audits
+Incident reporting obligations require structured detection and response capabilities
+Supply chain security requirements extend compliance scope to technology providers
+SecureSat Guardian Response
+NIS2 alignment through structured risk management measures mapped to satellite-specific threat categories
+Audit evidence generation including security event logs, configuration records, and incident response documentation
+Governance documentation outputs supporting regulatory submissions and certification processes
+Supply chain security measures providing evidence of technology provider security posture
+Key Mechanisms
+01
+Risk management framework aligned with NIS2 Article 21 requirements
+02
+Structured incident detection and reporting pipeline meeting NIS2 notification timelines
+03
+Security event logging with configurable retention and export formats
+04
+Configuration management records supporting audit evidence requirements
+05
+Supply chain security documentation and vendor risk assessment outputs
+06
+Governance reporting templates aligned with national implementing legislation
+07
+Periodic security assessment outputs for regulatory submission
+Modules Involved
+Threat Intelligence & Monitoring
+Integration API Layer
+Ground Station Zero-Trust
+Deployment Fit
+All deployment models. Compliance outputs generated regardless of sovereign, enclave, or hybrid configuration.
+
+Evidence & Assurance Approach
+NIS2 compliance mapping document maintained and updated with regulatory guidance evolution
+Audit evidence generation tested through mock regulatory audit exercises
+Incident reporting pipeline validated against NIS2 notification timeline requirements
+ISO 27001 certification (TÜV SÜD audited) provides foundational governance framework
+Related Reading
+Satellite Threat Landscape
+Sovereign Trust Model
+Classified Mission Segmentation
+Discuss This Scenario
+UC-12
+Pre-Launch Secure Key Injection
+Lifecycle
+High
+Scenario
+Before launch, mission cryptographic keys must be securely provisioned into satellite hardware. The key injection process spans manufacturing, integration, and testing phases — each introducing potential exposure or compromise opportunities. Post-launch key replacement for initial keying material is either impossible or severely constrained.
+
+Operational Impact
+Compromised pre-launch keys undermine entire mission cryptographic foundation
+Manufacturing chain exposure creates long-lead-time supply chain risks
+Inadequate key injection procedures produce undetectable vulnerabilities
+Post-launch remediation of compromised initial keys is operationally costly
+SecureSat Guardian Response
+Secure provisioning procedures with tamper-evident key injection into flight hardware
+Manufacturing chain security considerations including facility access controls and personnel vetting
+Key injection workflows with multi-party oversight, audit logging, and cryptographic verification
+Pre-launch key verification confirming correct provisioning before irreversible launch commitment
+Key Mechanisms
+01
+HSM-to-HSM key transfer protocols for manufacturing environment provisioning
+02
+Tamper-evident key injection hardware with physical security seals
+03
+Multi-party key injection ceremony with segregated duties
+04
+Cryptographic key verification (challenge-response) post-injection
+05
+Key material compartmentalisation during integration and testing phases
+06
+Manufacturing facility security assessment and access control requirements
+07
+Pre-launch key audit confirming complete provisioning across all subsystems
+08
+Emergency pre-launch re-keying procedures for suspected compromise scenarios
+Modules Involved
+Sovereign Key Management
+Integrity & Update Chain
+Post-Quantum Cryptographic Core
+Deployment Fit
+Sovereign on-premises for key generation and injection infrastructure. Key injection ceremonies conducted in approved secure facilities.
+
+Evidence & Assurance Approach
+Key injection procedures documented and audited as part of ISO 27001 information security management
+Manufacturing chain security requirements specified in procurement documentation
+Post-injection verification testing confirms correct key provisioning
+Pre-launch audit trail reviewed and signed off before launch commit
+Related Reading
+Sovereign Trust Model
+Post-Quantum Cryptographic Architecture
+Secure Firmware & OTA Update Protection
+Classified Mission Segmentation
+Discuss This Scenario
+Coverage
+Use Case Coverage Map
+Mapping of operational use cases to domain categories and SecureSat Guardian platform modules.
+
+ID	Use Case	Domain	Priority	Modules
+UC-01	TT&C Command Spoofing Prevention	Space Segment	Mission Critical	Post-Quantum Cryptographic Core, Sovereign Key Management, Threat Intelligence & Monitoring
+UC-02	Ground Station Compromise Mitigation	Ground Segment	Mission Critical	Ground Station Zero-Trust, Sovereign Key Management, Threat Intelligence & Monitoring, Integration API Layer
+UC-03	Quantum Decryption Future-Proofing	Lifecycle	High	Post-Quantum Cryptographic Core, Sovereign Key Management, Orbital Security Module
+UC-04	Secure Firmware & OTA Update Protection	Lifecycle	Mission Critical	Integrity & Update Chain, Sovereign Key Management, Post-Quantum Cryptographic Core
+UC-05	Constellation-Wide Attack Containment	Space Segment	Mission Critical	Orbital Security Module, Sovereign Key Management, Threat Intelligence & Monitoring, Integration API Layer
+UC-06	Inter-Satellite Link Encryption	Space Segment	High	Orbital Security Module, Post-Quantum Cryptographic Core, Sovereign Key Management
+UC-07	Emergency Sovereign Lockdown Mode	Space Segment	Mission Critical	Sovereign Key Management, Orbital Security Module, Threat Intelligence & Monitoring, Ground Station Zero-Trust
+UC-08	Telemetry Anomaly Detection	Space Segment	High	Threat Intelligence & Monitoring, Integration API Layer, Orbital Security Module
+UC-09	Mission Continuity During Cyber Incident	Lifecycle	Mission Critical	Orbital Security Module, Threat Intelligence & Monitoring, Ground Station Zero-Trust, Integration API Layer
+UC-10	Classified Mission Segmentation	Compliance	High	Sovereign Key Management, Post-Quantum Cryptographic Core, Orbital Security Module, Integration API Layer
+UC-11	Regulatory & NIS2 Compliance Support	Compliance	Foundational	Threat Intelligence & Monitoring, Integration API Layer, Ground Station Zero-Trust
+UC-12	Pre-Launch Secure Key Injection	Lifecycle	High	Sovereign Key Management, Integrity & Update Chain, Post-Quantum Cryptographic Core
+FAQ
+Frequently Asked Questions
+How does SecureSat Guardian authenticate commands on the TT&C uplink?
+Commands are cryptographically signed using per-satellite key material stored in HSM-backed infrastructure. Each command includes a monotonic sequence number and timestamp, preventing replay attacks. The satellite independently verifies the authentication code before executing any command.
+
+What happens if a ground station is compromised?
+SecureSat Guardian implements zero-trust ground station architecture with network segmentation and least privilege access. The satellite performs independent cryptographic verification of all commands regardless of the originating ground station's trust status. Per-station key isolation limits the blast radius of any single compromise.
+
+How does the platform address quantum computing threats to satellite encryption?
+The platform operates in hybrid cryptographic mode, combining classical algorithms with NIST-selected post-quantum candidates. A crypto agility framework enables algorithm replacement without firmware updates, allowing missions to transition to new algorithms as the quantum threat materialises over the satellite's operational lifetime.
+
+Can SecureSat Guardian protect inter-satellite links in a constellation?
+Yes. The platform provides authenticated encryption for inter-satellite crosslinks using lightweight protocols optimised for space-segment constraints. Each link uses ephemeral session keys with configurable refresh intervals. Per-satellite key isolation ensures that compromise of one node does not expose crosslink keys of others.
+
+How does the platform support NIS2 compliance for satellite operators?
+SecureSat Guardian provides structured risk management measures, security event logging, incident detection and reporting pipelines, and governance documentation outputs aligned with NIS2 Article 21 requirements. These capabilities support regulatory submissions and audit evidence generation for national implementing legislation.
+
+What deployment models are available for classified missions?
+The platform supports sovereign on-premises deployment, classified enclave operation (SECRET and above), and hybrid configurations with clear trust boundary definitions. All deployment models maintain sovereign key custody with no vendor access to cryptographic material. Multi-classification compartmentalisation is supported through independent cryptographic domains.
+
+Architecture & Proof Models
+For formal threat models, protocol specifications, and security proofs, download the technical whitepaper.
+
+Download Whitepaper
+Discuss Your Operational Scenarios
+Request a confidential briefing mapped to your specific satellite programme requirements.
+
+Request Technical Briefing
+Download Use Cases Overview
+
+
+Threat Intelligence
+The Satellite Threat Landscape
+Satellite systems face a unique and intensifying threat environment. State-level adversaries, criminal organisations, and non-state actors actively target space assets through electronic warfare, cyber operations, and supply chain exploitation.
+
+Signal Jamming & Interference
+High
+Deliberate RF interference targeting uplink/downlink frequencies to deny satellite communications. Ranges from localised tactical jamming to wide-area strategic denial.
+
+SecureSat Guardian Mitigation
+Frequency hopping, spread spectrum techniques, and adaptive link management integrated with anomaly detection.
+
+Command Spoofing
+Critical
+Injection of fabricated commands into the TT&C uplink channel, attempting to take unauthorised control of satellite manoeuvres, payload operations, or decommissioning sequences.
+
+SecureSat Guardian Mitigation
+Cryptographic command authentication, sequence numbering, timestamp validation, and multi-party authorisation for critical commands.
+
+Replay Attacks
+High
+Capture and retransmission of legitimate command sequences to trigger unintended satellite actions. Particularly dangerous for manoeuvre commands and payload activation sequences.
+
+SecureSat Guardian Mitigation
+Monotonic sequence counters, time-window validation, and nonce-based freshness guarantees on every authenticated command.
+
+Signals Intelligence (SIGINT)
+High
+Passive interception of telemetry downlinks and command uplinks for intelligence gathering. 'Harvest now, decrypt later' strategies pose long-term risks to mission confidentiality.
+
+SecureSat Guardian Mitigation
+End-to-end encryption with post-quantum hybrid modes. Forward secrecy through ephemeral keying.
+
+Cyber-Physical Attacks
+Critical
+Exploitation of software vulnerabilities in satellite bus computers, payload processors, or ground station systems to achieve persistent access and control.
+
+SecureSat Guardian Mitigation
+Secure boot chain, signed firmware updates, memory-safe software practices, and hardware-rooted trust anchors.
+
+Supply Chain Compromise
+High
+Insertion of malicious hardware or software components during satellite manufacture, integration, or ground system deployment. Dormant implants activated post-launch.
+
+SecureSat Guardian Mitigation
+Hardware bill-of-materials verification, firmware attestation, and cryptographic supply chain integrity measures.
+
+Ground Station Exploitation
+Critical
+Targeting ground station networks, mission control systems, and operator workstations as an indirect path to satellite control. Often the most accessible attack surface.
+
+SecureSat Guardian Mitigation
+Zero-trust ground station architecture, network segmentation, mutual authentication, and continuous monitoring.
+
+Quantum Computing Threats
+Emerging
+Future quantum computers capable of breaking RSA and ECC asymmetric cryptography. Satellite missions launching today will operate in a post-quantum threat environment.
+
+SecureSat Guardian Mitigation
+Hybrid PQC/classical cryptographic modes with crypto agility framework. Algorithm-agnostic key management subsystem.
+
+Operational Context
+Operational Constraints
+Satellite cybersecurity operates under unique physical and operational constraints that differentiate it fundamentally from terrestrial network security.
+
+Latency
+GEO round-trip delays of ~600ms require asynchronous security protocols and pre-positioned keying material.
+
+Bandwidth
+TT&C channels operate at kilobits-per-second, demanding minimal cryptographic overhead and compact message formats.
+
+Radiation
+Space-grade processors are radiation-hardened with limited computational capacity, constraining algorithm selection.
+
+Mission Duration
+15–25 year operational lifetimes require cryptographic agility to survive multiple generations of attack evolution.
+
+Related Use Cases
+UC-01
+TT&C Command Spoofing Prevention
+
+UC-02
+Ground Station Compromise Mitigation
+
+UC-03
+Quantum Decryption Future-Proofing
+
+UC-08
+Telemetry Anomaly Detection
+
+UC-09
+Mission Continuity During Cyber Incident
+
+Understand Your Threat Profile
+Request a confidential threat assessment for your satellite programme.
+
+Schedule Consultation
+Download Threat Brief
+
+
+Sovereign Trust Model
+Sovereignty by Architecture, Not by Promise
+SecureSat Guardian is designed so that cryptographic trust anchors, key material, and security-critical decisions remain under the exclusive control of the operating nation or organisation. No vendor backdoors. No shared tenancy. No offshore dependencies.
+
+Key Custody
+Sovereign Key Management
+Cryptographic keys are the root of trust for every satellite mission. SecureSat Guardian's key management subsystem ensures that all key material — generation, storage, distribution, rotation, and destruction — occurs within sovereign-controlled infrastructure.
+
+Hardware Security Modules (HSMs) provide tamper-resistant key storage with FIPS 140-3 Level 3 assurance. Key injection into satellite payloads follows a multi-party ceremony protocol with full audit trail.
+
+HSM-backed key generation with true random number sources
+Multi-party key injection ceremonies with audit logging
+Automated key rotation with configurable lifecycle policies
+Emergency key revocation with immediate satellite notification
+Escrow and recovery procedures under dual-control authorisation
+Key Generation
+TRNG-seeded generation within HSM boundary. Exportable only in encrypted form under transport keys.
+
+Key Injection
+Secure loading of mission keys into satellite payload via tamper-evident process with multi-party oversight.
+
+Key Distribution
+Encrypted key transport to ground stations and constellation nodes via authenticated channels with PQC protection.
+
+Key Rotation
+Scheduled and event-triggered rotation with zero-downtime transition. Old keys archived under destruction policy.
+
+Key Revocation
+Emergency revocation propagated via authenticated priority channel. Configurable revocation latency targets.
+
+Deployment Models
+Flexible Sovereign Deployment
+Sovereign On-Premises
+Full platform deployment within national data centres or military installations. Air-gapped operation supported. No external dependencies.
+
+Classified Enclave
+Deployment within classified computing environments meeting SECRET and above handling requirements. Cross-domain guard integration.
+
+Hybrid Deployment
+Split deployment with classified key management on-premises and monitoring components in approved cloud environments. Clear trust boundary definition.
+
+Coalition Operations
+Multi-national deployment supporting allied operations with cryptographic domain separation between partner nations.
+
+Ground Station Distributed
+Distributed deployment across geographically separated ground stations with secure inter-site synchronisation.
+
+Managed Sovereign
+Vendor-supported deployment where operational control and key custody remain with the sovereign operator. Support under NDA.
+
+Related Use Cases
+UC-07
+Emergency Sovereign Lockdown Mode
+
+UC-12
+Pre-Launch Secure Key Injection
+
+UC-10
+Classified Mission Segmentation
+
+UC-02
+Ground Station Compromise Mitigation
+
+Discuss Sovereign Deployment
+Every deployment is unique. Request a confidential architecture discussion for your programme.
+
+Request Technical Briefing
+Download Capability Statement
+SecureSat
+Guardian
+Sovereign-grade satellite command and communications security. Developed by Decent Cybersecurity.
+
+business@decentcybersecurity.eu
+decentcybersecurity.eu
+Platform
+
+Resources
+Documentation & Briefs
+Download unclassified product documentation suitable for procurement evaluation, technical assessment, and threat landscape review.
+
+Type
+All Types
+Briefs
+Whitepapers
+Datasheets
+Audience
+All Audiences
+Defence
+Operator
+Integrator
+SecureSat Guardian Technical Whitepaper — Sovereign Satellite Cybersecurity Architecture
+Flagship technical reference covering threat models, hybrid post-quantum cryptographic architecture, TT&C command authentication protocols, ground zero-trust, constellation containment, formal security proofs, NIS2 compliance mapping, and red-team scenario modelling.
+
+~50 pages
+Public / Unclassified
+defence
+operator
+integrator
+View & Download
+SecureSat Guardian — Operational Use Cases Overview
+Summary of 12 operational use cases covering space segment protection, ground station security, mission lifecycle integrity, and regulatory compliance. Includes coverage quadrant mapping.
+
+1 page
+Public / Unclassified
+defence
+operator
+integrator
+Download PDF
+SecureSat Guardian Capability Statement
+Executive summary of SecureSat Guardian capabilities, deployment models, and credibility indicators. Suitable for procurement decision-makers.
+
+2 pages
+Public / Unclassified
+defence
+operator
+integrator
+Download PDF
+SecureSat Guardian Technical Brief
+Detailed technical architecture overview including cryptographic suite, key management flows, TT&C security protocols, integration points, and compliance alignment.
+
+6–10 pages
+Public / Unclassified
+operator
+integrator
+Download PDF
+Satellite Threat Landscape Brief
+Threat taxonomy covering signal jamming, command spoofing, supply chain attacks, and quantum threats. Mapped to SecureSat Guardian mitigation capabilities.
+
+4–6 pages
+Public / Unclassified
+defence
+operator
+Download PDF
+Need Classified Documentation?
+Contact us to request documentation under NDA for classified programme evaluation.
+
+Request Under NDA
+Schedule 
+
+
+About
+SecureSat Guardian
+A sovereign-grade satellite cybersecurity platform designed for defence ministries, government space agencies, and strategic satellite operators who require the highest assurance for command and communications security.
+
+Purpose-Built for Satellite Security
+SecureSat Guardian exists because satellite missions operate in an increasingly contested domain. The convergence of sophisticated state-level cyber capabilities, commercial off-the-shelf satellite components, and the emergence of quantum computing creates a threat environment that demands purpose-built, sovereign-controlled security.
+
+Unlike general-purpose cybersecurity platforms adapted for space, SecureSat Guardian is architected from the ground up for the unique constraints and requirements of satellite TT&C, SATCOM, and payload data protection. Every design decision reflects the realities of orbital operations: constrained bandwidth, radiation-hardened processors, multi-decade mission durations, and the impossibility of physical access post-launch.
+
+The platform provides end-to-end security across the ground-to-orbit link, covering command authentication, telemetry integrity, key management, secure firmware updates, and anomaly detection — all under sovereign operator control.
+
+Defence-Aligned
+Designed for classified mission environments. Aligned with NATO, EU, and national security standards.
+
+Sovereign by Design
+No shared infrastructure. No vendor key access. Full sovereignty over cryptographic trust anchors.
+
+Constellation-Ready
+Scalable from single GEO assets to large LEO constellations with mesh security architecture.
+
+Quantum-Prepared
+Hybrid PQC/classical modes with crypto agility for multi-decade mission protection.
+
+Developed By
+Decent Cybersecurity
+SecureSat Guardian is developed by Decent Cybersecurity, a security engineering company focused on sovereign cybersecurity solutions for defence, aerospace, and critical infrastructure.
+
+Decent Cybersecurity holds industrial security clearances at NATO and EU SECRET levels through the National Security Authority of Slovakia. The company maintains ISO 9001 and ISO 27001 certifications audited by TÜV SÜD.
+
+As an ESA registered entity, Decent Cybersecurity participates in EU-funded secure space communications research and contributes to the development of next-generation satellite security architectures.
+
+NATO SECRET
+Industrial certificate
+EU SECRET
+Industrial certificate
+ISO 9001
+TÜV SÜD audited
+ISO 27001
+TÜV SÜD audited
+ESA Registered
+Entity registration
+EU Research
+Funded programme participation
+NATO / EU SECRET Clearance
+ISO 9001 & 27001 (TÜV SÜD)
+ESA Registered Entity
+EU-funded Space Research
+Ready to Secure Your
